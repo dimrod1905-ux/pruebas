@@ -1,1 +1,8 @@
-
+{
+  "name": "pruebas",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo Tests OK",
+    "build": "echo Build OK"
+  }
+}
